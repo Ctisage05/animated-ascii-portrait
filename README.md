@@ -80,9 +80,6 @@ The goal of this project is to experiment with creative coding, explore animatio
 
 IT Student | Creative Developer | Frontend Enthusiast
 
-- GitHub: [@chetanatisage26-afk](https://github.com/chetanatisage26-afk)
-- LinkedIn: [Chetana Tisage](https://linkedin.com/in/chetana-tisage-91a081376)
-
 ## 📜 License
 
 This project is distributed under the license included in the repository. Please review the `LICENSE` file for usage and distribution terms.
